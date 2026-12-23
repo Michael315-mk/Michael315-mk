@@ -8,10 +8,10 @@ I'm a Computer Science student from Brazil 🇧🇷
 
 **About Me**
 
-- 🎓 Studying **Computer Science** at [CEFET-RJ](http://www.cefet-rj.br/) (Federal Center for Technological Education)
-- ❤️ I love solving problems with **Python** (AI/Data) and **C** (Low-Level Systems)
-- 🚀 **Actively seeking internship opportunities** and new challenges.
-- 🧠 Knowledge of **Microsoft Office (Complete)**, **SQL**, and **Programming Logic**
+-  Studying **Computer Science** at [UFCI-RJ]([https://www.cefet-rj.br/]) (Universidade Federal de Ciência e Inovação do Rio de Janeiro)
+-  I love solving problems with **Python** (AI/Data) and **C** (Low-Level Systems)
+- **Actively seeking internship opportunities** and new challenges.
+-  Knowledge of **Microsoft Office (Complete)**, **SQL**, and **Programming Logic**
 - 🇺🇸 **Fluent English**
 
 <br>
