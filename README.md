@@ -30,7 +30,7 @@ I'm a Computer Science student from Brazil 🇧🇷
 
 
 ## 📚 Academic Background
-- 🎓 **B.S. in Computer Science** | CEFET-RJ  
+- 🎓 **B.S. in Computer Science** | UFCI-RJ  
 - ⏳ 5rd Semester 
 
 <br />
